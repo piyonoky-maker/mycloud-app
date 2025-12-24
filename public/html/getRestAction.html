@@ -1,0 +1,11 @@
+<script>
+  // Rest와 Restful (Rest지키는 API-C(POST), R(GET), U(PUT), D(DELETE)) API차이점에 대해 말
+  // console.log('getRestAction.html 페이지 호출');
+
+  //const paramsString = "email=test@test.com&password=1234567890";
+  console.log(window.location.search);
+  let searchParams = new URLSearchParams(window.location.search);
+
+  console.log(`email: ${searchParams.get("email")}\npassword: ${searchParams.get("password")}`);
+  
+</script>
